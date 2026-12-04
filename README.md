@@ -5,7 +5,7 @@ presensi lewat scan QR, dan profil. Dibuat dengan Flutter dan REST API — data
 demonya dilayani mock lokal karena server aslinya sudah tidak aktif.
 
 > Proyek akademik (Project Based Learning) — aplikasi mobile + admin panel.
-> Aplikasi admin-nya ada di repo [pbl-admin-kelompok-3](../pbl-admin-kelompok-3).
+> Aplikasi admin-nya ada di repo [simpadu-admin-flutter](https://github.com/SulthonShobrie/simpadu-admin-flutter).
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)
