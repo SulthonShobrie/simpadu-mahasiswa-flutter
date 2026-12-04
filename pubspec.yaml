@@ -14,6 +14,7 @@ dependencies:
   # Versi di bawah ini disesuaikan tepat dengan pubspec.lock
   flutter_dotenv: 6.0.1
   http: 1.6.0
+  mobile_scanner: ^5.1.1
   pretty_dio_logger: ^1.4.0
   provider: 6.1.5+1
   shared_preferences: 2.5.5
@@ -22,12 +23,10 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
-  mobile_scanner: ^5.1.1
 
 flutter:
   uses-material-design: true
   
   # Pastikan file .env dan folder assets/images benar-benar ada di root proyek
   assets:
-    - .env
-    - assets/images/logo.png
+    - assets/images/

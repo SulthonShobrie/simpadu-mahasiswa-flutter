@@ -8,7 +8,8 @@ import 'screens/main_navigation_screen.dart';
 Future<void> main() async {
   // Baris ini wajib ada jika menggunakan .env sebelum runApp dipanggil
   WidgetsFlutterBinding.ensureInitialized();
-  await dotenv.load(fileName: ".env");
+  // .env opsional: tanpa file itu, ApiService memakai baseUrl default di kodenya.
+  await dotenv.load(fileName: ".env", isOptional: true);
 
   runApp(const MyApp());
 }
