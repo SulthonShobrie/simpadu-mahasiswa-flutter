@@ -18,6 +18,9 @@ demonya dilayani mock lokal karena server aslinya sudah tidak aktif.
   <img src="docs/screenshots/04-akun.png" width="215">
 </p>
 
+**[Download APK v0.1.0](https://github.com/SulthonShobrie/simpadu-mahasiswa-flutter/releases/download/v0.1.0/simpadu-v0.1.0.apk)** ·
+tanpa server pun aplikasi tetap jalan memakai data contoh bawaan.
+
 ## Fitur
 
 | Fitur | Keterangan |
@@ -71,6 +74,9 @@ Kalau mau menunjuk server lain, salin `.env.example` jadi `.env` lalu isi
 
 - Semua request melewati satu `ApiService`, jadi endpoint bisa diganti tanpa
   menyentuh UI.
+- Kalau API tidak bisa dihubungi, aplikasi jatuh ke **mode demo**: data contoh
+  dari `assets/demo/*.json` (`StudentProvider.isDemo`). Ini yang membuat APK
+  tetap bisa dicoba di HP tanpa server.
 - Error jaringan ditangani per-endpoint dengan pesan yang bisa dibaca pengguna.
 - `flutter analyze` bersih dari error (hanya info deprecation bawaan SDK).
 

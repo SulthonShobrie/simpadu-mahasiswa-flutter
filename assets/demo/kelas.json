@@ -1,0 +1,55 @@
+[
+  {
+    "kode": "TIF-301",
+    "nama_mata_kuliah": "Pemrograman Mobile",
+    "sks": 3,
+    "dosen_pengampu": "Dr. Ahmad Fauzi",
+    "sesi_list": [
+      {
+        "pertemuan_ke": 1,
+        "tanggal": "2026-09-04",
+        "topik": "Pengenalan Flutter",
+        "is_hadir": true,
+        "daftar_materi": [
+          { "judul": "Slide 01 - Pengenalan", "tipe_file": "PDF", "ukuran": "1.2 MB" }
+        ]
+      },
+      {
+        "pertemuan_ke": 2,
+        "tanggal": "2026-09-11",
+        "topik": "Widget & Layout",
+        "is_hadir": true,
+        "daftar_materi": [
+          { "judul": "Slide 02 - Widget", "tipe_file": "PDF", "ukuran": "980 KB" }
+        ]
+      }
+    ],
+    "teman_sekelas": ["Ayu Lestari", "Bagas Prakoso", "Citra Dewi"]
+  },
+  {
+    "kode": "TIF-302",
+    "nama_mata_kuliah": "Basis Data Lanjut",
+    "sks": 2,
+    "dosen_pengampu": "Rina Kartika, M.Kom",
+    "sesi_list": [
+      {
+        "pertemuan_ke": 1,
+        "tanggal": "2026-09-05",
+        "topik": "Normalisasi",
+        "is_hadir": true,
+        "daftar_materi": [
+          { "judul": "Latihan Normalisasi", "tipe_file": "DOCX", "ukuran": "340 KB" }
+        ]
+      }
+    ],
+    "teman_sekelas": ["Ayu Lestari", "Dimas Saputra"]
+  },
+  {
+    "kode": "TIF-303",
+    "nama_mata_kuliah": "Struktur Data",
+    "sks": 3,
+    "dosen_pengampu": "Ir. Budi Santoso",
+    "sesi_list": [],
+    "teman_sekelas": ["Citra Dewi", "Dimas Saputra"]
+  }
+]

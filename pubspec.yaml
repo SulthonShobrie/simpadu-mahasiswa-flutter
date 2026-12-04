@@ -30,3 +30,4 @@ flutter:
   # Pastikan file .env dan folder assets/images benar-benar ada di root proyek
   assets:
     - assets/images/
+    - assets/demo/
