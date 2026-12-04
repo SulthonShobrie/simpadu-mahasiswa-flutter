@@ -8,7 +8,7 @@ class ApiService {
   // Membaca Base URL API Kelompok 3 (Mahasiswa) dari file .env
   final String baseUrl =
       dotenv.env['API_KELOMPOK_3'] ??
-      'https://api-mahasiswa-4a.akufarish.my.id:8874';
+      'http://127.0.0.1:8874';
 
   // Headers standar untuk JSON API
   Map<String, String> get _headers => {
