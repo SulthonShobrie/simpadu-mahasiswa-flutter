@@ -50,12 +50,12 @@ Aplikasi default mengarah ke mock API `http://127.0.0.1:8874`, jadi jalankan
 mock-nya dulu:
 
 ```bash
-python ..\..\tools\mock_api.py   # terminal 1
+python tools\mock_api.py   # terminal 1
 flutter pub get && flutter run -d chrome   # terminal 2
 ```
 
-Mock-nya ada di `tools/mock_api.py` (satu folder di atas repo ini). Isinya data
-contoh untuk semua endpoint: profil, kelas, presensi QR, dan admin.
+Mock-nya ada di `tools/mock_api.py` — data contoh untuk semua endpoint: profil,
+kelas, presensi QR.
 
 Kalau mau menunjuk server lain, salin `.env.example` jadi `.env` lalu isi
 `API_KELOMPOK_3`.
@@ -69,4 +69,4 @@ Kalau mau menunjuk server lain, salin `.env.example` jadi `.env` lalu isi
 
 ## Lisensi
 
-Proyek akademik, dipublikasikan sebagai portofolio. Bebas dibaca dan dipelajari.
+MIT — lihat [LICENSE](LICENSE). Proyek akademik, dipublikasikan sebagai portofolio.
