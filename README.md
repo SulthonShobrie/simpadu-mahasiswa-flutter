@@ -11,6 +11,13 @@ demonya dilayani mock lokal karena server aslinya sudah tidak aktif.
 ![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS%20%7C%20Web-lightgrey)
 
+<p align="center">
+  <img src="docs/screenshots/01-beranda.png" width="215">
+  <img src="docs/screenshots/02-jadwal.png" width="215">
+  <img src="docs/screenshots/03-kelas.png" width="215">
+  <img src="docs/screenshots/04-akun.png" width="215">
+</p>
+
 ## Fitur
 
 | Fitur | Keterangan |
