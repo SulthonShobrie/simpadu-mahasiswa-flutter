@@ -1,8 +1,8 @@
 # Simpadu — Portal Akademik Mahasiswa (Flutter)
 
 Aplikasi mobile portal akademik untuk mahasiswa: lihat jadwal & kelas, KRS, KHS,
-presensi lewat scan QR, dan profil. Dibuat dengan Flutter, terhubung ke REST API
-akademik (backend terpisah).
+presensi lewat scan QR, dan profil. Dibuat dengan Flutter dan REST API — data
+demonya dilayani mock lokal karena server aslinya sudah tidak aktif.
 
 > Proyek akademik (Project Based Learning) — aplikasi mobile + admin panel.
 > Aplikasi admin-nya ada di repo [pbl-admin-kelompok-3](../pbl-admin-kelompok-3).
@@ -46,30 +46,19 @@ lib/
 
 ## Menjalankan
 
-```bash
-flutter pub get
-cp .env.example .env        # opsional, lihat catatan di bawah
-flutter run
-```
-
-Tanpa `.env`, aplikasi memakai base URL default di
-`lib/services/api_services.dart`. Isi `.env` kalau mau menunjuk server lain:
-
-```
-API_KELOMPOK_3=http://127.0.0.1:8874
-```
-
-### Demo tanpa server kampus
-
-Backend proyek ini milik kelas dan tidak publik. Untuk demo lokal, jalankan mock
-API dari folder [`tools/`](../../tools):
+Aplikasi default mengarah ke mock API `http://127.0.0.1:8874`, jadi jalankan
+mock-nya dulu:
 
 ```bash
-python ..\..\tools\mock_api.py   # http://127.0.0.1:8874
-flutter run -d chrome
+python ..\..\tools\mock_api.py   # terminal 1
+flutter pub get && flutter run -d chrome   # terminal 2
 ```
 
-Lalu set `API_KELOMPOK_3=http://127.0.0.1:8874` di `.env`.
+Mock-nya ada di `tools/mock_api.py` (satu folder di atas repo ini). Isinya data
+contoh untuk semua endpoint: profil, kelas, presensi QR, dan admin.
+
+Kalau mau menunjuk server lain, salin `.env.example` jadi `.env` lalu isi
+`API_KELOMPOK_3`.
 
 ## Catatan teknis
 
